@@ -1,0 +1,28 @@
+=========================================================
+               Rincian Tugas Proyek
+=========================================================
+
+Nama Proyek: Aplikasi Manajemen Inventaris Barang
+Deskripsi: Aplikasi untuk mengelola stok barang di toko/gudang.
+Fitur Utama:
+- CRUD Barang
+- Laporan Transaksi Stok (Masuk/Keluar)
+- Notifikasi Stok Rendah
+- Laporan Inventaris
+
+=========================================================
+             Pembagian Tugas Kelompok
+=========================================================
+1. Anggota 1: Implementasi Model dan DatabaseConnection
+   - Tugas: Membuat kelas `Barang.java`, `Transaksi.java`, `Notifikasi.java`, dan `DatabaseConnection.java`.
+   - Integrasi model dengan controller.
+
+2. Anggota 2: Implementasi Controller
+   - Tugas: Membuat kelas `BarangController.java`, `TransaksiController.java`, dan `NotifikasiController.java`.
+   - Logika bisnis untuk setiap fitur.
+
+3. Anggota 3: Implementasi View (Java Swing)
+   - Tugas: Membuat antarmuka pengguna (`MainMenuView.java`, `BarangView.java`, `TransaksiView.java`, dan `LaporanView.java`).
+
+4. Anggota 4: Utilitas dan Laporan
+   - Tugas: Membuat kelas di `utils` dan membantu pengujian.

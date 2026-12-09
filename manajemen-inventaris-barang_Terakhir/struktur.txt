@@ -1,0 +1,28 @@
+project/
+├── src/
+│   ├── model/
+│   │   ├── Barang.java +
+│   │   ├── TransaksiStok.java +
+│   │   ├── Notifikasi.java +
+│   │   └── LaporanInventaris.java +
+│   ├── view/
+│   │   ├── MainView.java
+│   │   ├── BarangView.java
+│   │   ├── TransaksiView.java
+│   │   ├── NotifikasiView.java 
+│   │   └── LaporanInventarisView.java 
+│   ├── controller/
+│   │   ├── BarangController.java
+│   │   ├── TransaksiController.java
+│   │   ├── NotifikasiController.java
+│   │   └── LaporanInventarisController.java
+│   ├── config/
+│   │   └── DatabaseConnection.java +
+│   └── main/
+│       └── Main.java
+├── lib/
+│   └── mysql-connector-java-x.x.x.jar +
+├── README.md
+├── .gitignore
+└── db/
+    └── db_gudang.sql

@@ -1,0 +1,17 @@
+
+# NetBeans build files
+/build/
+/dist/
+/nbdist/
+/nbbuild/
+
+# Java compiled files
+*.class
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE files
+*.swp
+*~

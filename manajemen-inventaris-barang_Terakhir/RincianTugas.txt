@@ -1,0 +1,70 @@
+=========================================================
+                 Rincian Tugas Proyek
+=========================================================
+
+Nama Proyek: Aplikasi Manajemen Inventaris Barang
+Deskripsi: Aplikasi untuk mengelola stok barang di toko/gudang
+Fitur Utama:
+- CRUD Barang
+- Laporan Transaksi Stok (Masuk/Keluar)
+- Notifikasi Stok Rendah
+- Laporan Inventaris
+
+=========================================================
+                 Pembagian Tugas Kelompok
+=========================================================
+
+1. Anggota 1: Implementasi Model dan DatabaseConnection
+   - Tanggung Jawab:
+     - Membuat kelas di package `model`:
+       - Barang.java
+       - Transaksi.java
+       - Notifikasi.java
+     - Menangani koneksi ke database menggunakan MySQL:
+       - DatabaseConnection.java
+   - Integrasi model dengan controller.
+
+2. Anggota 2: Implementasi Controller
+   - Tanggung Jawab:
+     - Membuat kelas di package `controller`:
+       - BarangController.java (CRUD Barang)
+       - TransaksiController.java (Transaksi Stok)
+       - NotifikasiController.java (Peringatan Stok Rendah)
+   - Logika bisnis untuk setiap fitur.
+
+3. Anggota 3: Implementasi View (Java Swing)
+   - Tanggung Jawab:
+     - Membuat antarmuka pengguna di package `view`:
+       - MainMenuView.java (Menu utama aplikasi)
+       - BarangView.java (CRUD Barang)
+       - TransaksiView.java (Transaksi stok masuk/keluar)
+       - LaporanView.java (Laporan inventaris dan stok)
+   - Menyambungkan tampilan ke controller.
+
+4. Anggota 4: Utilitas dan Laporan
+   - Tanggung Jawab:
+     - Membuat utilitas tambahan di package `utils`:
+       - AlertUtils.java (Dialog peringatan dan informasi)
+       - DateUtils.java (Format tanggal)
+       - ValidationUtils.java (Validasi input pengguna)
+     - Membantu testing laporan dan tampilan.
+
+=========================================================
+                Deadline dan Tugas Akhir
+=========================================================
+- Deadline: 
+- Tugas Akhir:
+  - Program dapat dijalankan dengan menu utama.
+  - CRUD Barang berhasil diintegrasikan.
+  - Laporan stok dan transaksi dapat diakses.
+  - Notifikasi stok rendah bekerja sesuai logika.
+
+=========================================================
+                     Catatan Tambahan
+=========================================================
+- Pastikan semua file dikomentari dengan baik.
+- Gunakan JavaDoc untuk dokumentasi kelas dan metode.
+- Testing dilakukan secara bersama sebelum responsi.
+- Tugas ini akan dipertanggungjawabkan saat responsi.
+
+=========================================================

@@ -1,0 +1,38 @@
+Tugas Rancang/
+├─ Manajemen Inventaris Barang/
+│  ├─ src/
+│  │  ├─ controller/
+│  │  │  ├─ BarangController.java
+│  │  │  ├─ TransaksiController.java
+│  │  │  └─ NotifikasiController.java
+│  │  ├─ model/
+│  │  │  ├─ Barang.java
+│  │  │  ├─ Transaksi.java
+│  │  │  ├─ DatabaseConnection.java
+│  │  │  └─ Notifikasi.java
+│  │  ├─ view/
+│  │  │  ├─ MainMenuView.java
+│  │  │  ├─ BarangView.java
+│  │  │  ├─ TransaksiView.java
+│  │  │  └─ LaporanView.java
+│  │  ├─ utils/
+│  │  │  ├─ AlertUtils.java
+│  │  │  ├─ DateUtils.java
+│  │  │  └─ ValidationUtils.java
+│  │  └─ main/
+│  │     └─ Main.java
+│  ├─ docs/
+│  │  ├─ RincianTugas.txt
+│  │  ├─ Struktur.txt
+│  │  ├─ README.md
+│  │  ├─ ArsitekturProyek.pdf
+│  │  ├─ DiagramKelas.png
+│  │  └─ DiagramERD.png
+│  ├─ test/
+│  │  ├─ BarangTest.java
+│  │  ├─ TransaksiTest.java
+│  │  └─ DatabaseConnectionTest.java
+│  ├─ assets/
+│  │  ├─ logo.png
+│  │  └─ sample_data.sql
+│  └─ .gitignore
